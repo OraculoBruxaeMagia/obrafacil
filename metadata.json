@@ -1,0 +1,6 @@
+{
+  "name": "ObraCerta",
+  "description": "Gestão de obras, orçamentos com IA e controle financeiro real para pequenos construtores, empreiteiros e maridos de aluguel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
